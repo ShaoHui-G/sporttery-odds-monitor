@@ -1,0 +1,49 @@
+{
+  "fetch_interval": 60,
+  "request_timeout": 10,
+  "retry_times": 3,
+  "retry_wait": 3,
+  "bonus_change_threshold": 0.01,
+  "redis_key_prefix": "zgzcw:bjzs:match:",
+  "api_url_templates": [
+    "https://plzx.zgzcw.com/bjzs"
+  ],
+  "match_list_api_url_templates": [
+    "https://plzx.zgzcw.com/bjzs"
+  ],
+  "predict_on_change_only": true,
+  "history_max_points": 800,
+  "opening_lookback_days": 7,
+  "request_min_interval_seconds": 3.0,
+  "rate_limit_cooldown_seconds": 300,
+  "prediction_weights": {
+    "home_advantage": 0.08,
+    "draw_bias": 0.03,
+    "handicap_factor": 0.1,
+    "euro_trend_factor": 0.25,
+    "asian_trend_factor": 0.2
+  },
+  "fusion_weights": {
+    "poisson": 0.45,
+    "odds": 0.55
+  },
+  "request_cookie": "",
+  "webhook_url": "",
+  "log_level": "INFO",
+  "redis": {
+    "host": "127.0.0.1",
+    "port": 6379,
+    "db": 0,
+    "password": ""
+  },
+  "monitored_matches": [
+    {
+      "match_id": "请替换为当期真实match_id",
+      "name": "示例比赛A（占位）"
+    },
+    {
+      "match_id": "请替换为当期真实match_id",
+      "name": "示例比赛B（占位）"
+    }
+  ]
+}

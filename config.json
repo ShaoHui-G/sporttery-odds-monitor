@@ -1,0 +1,53 @@
+{
+  "fetch_interval": 60,
+  "request_timeout": 10,
+  "retry_times": 3,
+  "retry_wait": 3,
+  "bonus_change_threshold": 0.01,
+  "redis_key_prefix": "zgzcw:bjzs:match:",
+  "api_url_templates": [
+    "https://plzx.zgzcw.com/bjzs"
+  ],
+  "match_list_api_url_templates": [
+    "https://plzx.zgzcw.com/bjzs"
+  ],
+  "predict_on_change_only": true,
+  "history_max_points": 800,
+  "opening_lookback_days": 7,
+  "request_min_interval_seconds": 3.0,
+  "rate_limit_cooldown_seconds": 300,
+  "prediction_weights": {
+    "home_advantage": 0.08,
+    "draw_bias": 0.03,
+    "handicap_factor": 0.1,
+    "euro_trend_factor": 0.25,
+    "asian_trend_factor": 0.2
+  },
+  "fusion_weights": {
+    "poisson": 0.45,
+    "odds": 0.55
+  },
+  "request_cookie": "HWWAFSESID=a26ff7610be4f55e85; HWWAFSESTIME=1781590760043; JSESSIONID=18C44106DC52CA8413DE7B36F3CD24D7; c_rec_sid=26000000000; uuid_174b4710-d317-11eb-9b74-d1a9bcf1ebcf=3a84190b-280f-4733-8e5c-474ea2025dac; Hm_lvt_d4c310dff416cd364819e19479a8b230=1781590762; HMACCOUNT=E109699DFD6FACE4; href=https%3A%2F%2Fplzx.zgzcw.com%2Fbjzs; accessId=174b4710-d317-11eb-9b74-d1a9bcf1ebcf; qimo_seosource_0=%E7%AB%99%E5%86%85; qimo_seokeywords_0=; qimo_seosource_174b4710-d317-11eb-9b74-d1a9bcf1ebcf=%E7%AB%99%E5%86%85; qimo_seokeywords_174b4710-d317-11eb-9b74-d1a9bcf1ebcf=; qimo_xstKeywords_174b4710-d317-11eb-9b74-d1a9bcf1ebcf=; cloudwaf_baseurl=a911351b2e0d435d8f585f119f38604e; preurl=/bjzs; WAFSESSCC_TAG=cGx6eC56Z3pjdy5jb21hOTExMzUxYjJlMGQ0MzVkOGY1ODVmMTE5ZjM4NjA0ZV8xNC4xNDUuMTkyLjEyMw==; captcha_rand_code=MTc4MTU5OTI4OS45MjN8MTM3M3w2MmQyYjJkNWMxMDgwODdiNGI3MzMxZjBlMjkwMzAwYjRiODk4ZWIxZDEwNzk4ODRjNzQ5OGQ5MWZkZDg5MWQ5; Hm_lpvt_d4c310dff416cd364819e19479a8b230=1781599334; pageViewNum=13",
+  "webhook_url": "",
+  "log_level": "INFO",
+  "redis": {
+    "host": "127.0.0.1",
+    "port": 6379,
+    "db": 0,
+    "password": ""
+  },
+  "monitored_matches": [
+    {
+      "match_id": "4460926",
+      "name": "bjzs-4460926"
+    },
+    {
+      "match_id": "4460967",
+      "name": "bjzs-4460967"
+    },
+    {
+      "match_id": "4460929",
+      "name": "bjzs-4460929"
+    }
+  ]
+}
